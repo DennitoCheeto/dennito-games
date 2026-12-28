@@ -10,6 +10,11 @@
     "Peach und Bow haben keine weißen Pixel mehr",
     "Frösche quaken beim Anklicken jetzt auch im Teich",
     "Neuer Sound, wenn eine Freundschaft steigt"
+   ],
+   "notes_en": [
+    "Peach and Bow no longer have white pixels",
+    "Frogs now croak in the pond too when you click them",
+    "New sound when a friendship grows"
    ]
   },
   "lost_and_found": {
@@ -23,6 +28,12 @@
     "Spielmenü mit Optionen, Esc beendet nicht mehr sofort",
     "Förderbänder, die zur Größe der Crew passen",
     "Du stellst neue Helfer einzeln ein"
+   ],
+   "notes_en": [
+    "New title screen",
+    "Game menu with options, Esc no longer quits right away",
+    "Conveyor belts that match the size of your crew",
+    "You hire new helpers one at a time"
    ]
   },
   "frogball": {
@@ -36,6 +47,12 @@
     "Kämpfe mit zwei Reihen, Fernkämpfern und stärkeren Endbossen",
     "Neue Dinge werden erklärt, sobald sie zum ersten Mal auftauchen",
     "Pause geht jederzeit, auch mitten im Angriff"
+   ],
+   "notes_en": [
+    "50 new finds, now 96, and new pictures for all of them",
+    "Battles with two rows, ranged fighters and stronger final bosses",
+    "New things are explained the first time they appear",
+    "Pause at any time, even in the middle of an attack"
    ]
   },
   "stuffed": {
@@ -49,6 +66,12 @@
     "Comfy Cloud mit neuer Aura und kuscheliger Welle",
     "Neue Musik während der Runden",
     "Jedes Menü lässt sich mit einem X schließen"
+   ],
+   "notes_en": [
+    "Every weapon evolution now has its own look",
+    "Comfy Cloud with a new aura and a cuddly wave",
+    "New music during the rounds",
+    "Every menu can be closed with an X"
    ]
   },
   "froschtrupp": {
@@ -62,7 +85,19 @@
     "Sieben Bosse bis zur Eulenkönigin",
     "Sechs Kombos aus zwei Froscharten",
     "Geschenke nach je fünf Wellen"
+   ],
+   "notes_en": [
+    "Three areas: pond, swamp and night forest",
+    "Seven bosses up to the Owl Queen",
+    "Six combos of two kinds of frogs",
+    "Gifts after every five waves"
    ]
   }
+ },
+ "launcher": {
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/launcher-1.1.0.pck",
+  "sha256": "b2d4a64d4304404f5e51cc611b94c0fb89e575baa8d2abef6bf670d45f6351d3",
+  "date": "2026-12-28"
  }
 }
