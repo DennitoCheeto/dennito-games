@@ -1,16 +1,15 @@
 {
  "games": {
   "froggy_pond": {
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/froggy_pond-1.0.0.pck",
-   "sha256": "7ed5b1da517f0c429d1f8fabb255967e6c31f7e2be960884d8cc254a80433f54",
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/froggy_pond-1.0.1.pck",
+   "sha256": "95ce13851724ce40b84d36f94b692283d62ff55e3512dfb70f32ac69e8f8d82a",
    "date": "2026-12-28",
-   "size": 31503840,
+   "size": 31503904,
    "notes": [
-    "Alle 33 Frösche und die Hüte sind neu gezeichnet",
-    "Das Froschbuch ist nach Seltenheit sortiert",
-    "Bis zu 15 Frösche sind gleichzeitig am Teich",
-    "Neues Wetter: Gewitter, Nebel, Regenbogen und Sternschnuppen"
+    "Peach und Bow haben keine weißen Pixel mehr",
+    "Frösche quaken beim Anklicken jetzt auch im Teich",
+    "Neuer Sound, wenn eine Freundschaft steigt"
    ]
   },
   "lost_and_found": {
