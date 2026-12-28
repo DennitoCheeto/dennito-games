@@ -26,16 +26,16 @@
    ]
   },
   "frogball": {
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/frogball-1.0.0.pck",
-   "sha256": "49bf877704c466684537f7c3ae84b47681415be09db21d2d3325bcba5986f1d5",
+   "version": "1.1.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/frogball-1.1.0.pck",
+   "sha256": "6e94456bb494cd27266d370e681fd05c6e2589672ffaa5c4c6c387e7cd48e8d1",
    "date": "2026-12-28",
-   "size": 9148740,
+   "size": 9241876,
    "notes": [
-    "Englisch als zweite Sprache, umschaltbar in den Einstellungen",
-    "Drei Gebiete: Teich, Sumpf und Nachtwald",
-    "Bretter, die sich beim Zielen bewegen",
-    "Gespeichert wird nach jedem Schritt auf der Karte"
+    "50 neue Fundstücke, jetzt 96, und neue Bilder für alle",
+    "Kämpfe mit zwei Reihen, Fernkämpfern und stärkeren Endbossen",
+    "Neue Dinge werden erklärt, sobald sie zum ersten Mal auftauchen",
+    "Pause geht jederzeit, auch mitten im Angriff"
    ]
   },
   "stuffed": {
