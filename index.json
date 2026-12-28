@@ -1,0 +1,69 @@
+{
+ "games": {
+  "froggy_pond": {
+   "version": "1.0.0",
+   "url": "https://github.com/DennitoCheeto/dennito-games/releases/download/spiele-1/froggy_pond-1.0.0.pck",
+   "sha256": "7ed5b1da517f0c429d1f8fabb255967e6c31f7e2be960884d8cc254a80433f54",
+   "date": "2026-12-28",
+   "size": 31503840,
+   "notes": [
+    "Alle 33 Frösche und die Hüte sind neu gezeichnet",
+    "Das Froschbuch ist nach Seltenheit sortiert",
+    "Bis zu 15 Frösche sind gleichzeitig am Teich",
+    "Neues Wetter: Gewitter, Nebel, Regenbogen und Sternschnuppen"
+   ]
+  },
+  "lost_and_found": {
+   "version": "1.0.0",
+   "url": "https://github.com/DennitoCheeto/dennito-games/releases/download/spiele-1/lost_and_found-1.0.0.pck",
+   "sha256": "ff3c0077fe9d96e01bbd40e50e2c3da29240dea655ed6ec490b94d09a5b7be75",
+   "date": "2026-12-28",
+   "size": 951884,
+   "notes": [
+    "Neuer Titelbildschirm",
+    "Spielmenü mit Optionen, Esc beendet nicht mehr sofort",
+    "Förderbänder, die zur Größe der Crew passen",
+    "Du stellst neue Helfer einzeln ein"
+   ]
+  },
+  "frogball": {
+   "version": "1.0.0",
+   "url": "https://github.com/DennitoCheeto/dennito-games/releases/download/spiele-1/frogball-1.0.0.pck",
+   "sha256": "49bf877704c466684537f7c3ae84b47681415be09db21d2d3325bcba5986f1d5",
+   "date": "2026-12-28",
+   "size": 9148740,
+   "notes": [
+    "Englisch als zweite Sprache, umschaltbar in den Einstellungen",
+    "Drei Gebiete: Teich, Sumpf und Nachtwald",
+    "Bretter, die sich beim Zielen bewegen",
+    "Gespeichert wird nach jedem Schritt auf der Karte"
+   ]
+  },
+  "stuffed": {
+   "version": "1.0.0",
+   "url": "https://github.com/DennitoCheeto/dennito-games/releases/download/spiele-1/stuffed-1.0.0.pck",
+   "sha256": "4a082b80f55c0fec0f6c8909c022394dc0de6ba31fb65dc68c91e3218ac293d2",
+   "date": "2026-12-28",
+   "size": 1988268,
+   "notes": [
+    "Jede Waffen-Entwicklung hat jetzt ihren eigenen Look",
+    "Comfy Cloud mit neuer Aura und kuscheliger Welle",
+    "Neue Musik während der Runden",
+    "Jedes Menü lässt sich mit einem X schließen"
+   ]
+  },
+  "froschtrupp": {
+   "version": "1.0.0",
+   "url": "https://github.com/DennitoCheeto/dennito-games/releases/download/spiele-1/froschtrupp-1.0.0.pck",
+   "sha256": "991f62332c5a1716439f3594043346b75ed872f194fcfcefbec3c2a97e90cd4a",
+   "date": "2026-12-28",
+   "size": 5054472,
+   "notes": [
+    "Drei Gebiete: Teich, Sumpf und Nachtwald",
+    "Sieben Bosse bis zur Eulenkönigin",
+    "Sechs Kombos aus zwei Froscharten",
+    "Geschenke nach je fünf Wellen"
+   ]
+  }
+ }
+}
