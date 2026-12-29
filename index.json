@@ -94,22 +94,24 @@
    ]
   },
   "project_terra": {
-   "version": "0.25.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.25.0.pck",
-   "sha256": "13df20cbb45ac5c77e5f25ad0369d1061222f435920fff7be759f1e47ebdcb86",
+   "version": "0.29.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.29.0.pck",
+   "sha256": "eb470ed440a4f249f29c2bf70464a24c8bce59913b47ab90b101898578c2a9d7",
    "date": "2026-12-29",
-   "size": 12653696,
+   "size": 12738684,
    "notes": [
-    "Neu: das Schneeland mit zugefrorenen Seen und Eishöhlen",
-    "Frostwaffen machen Gegner langsam, dazu Schneemannkanone und Schlittschuhe",
-    "Alle normalen Gegner und die Bäume sind neu gezeichnet",
-    "Nachts kommt der Brocken: langsam, aber mit harter Steinfaust"
+    "Begleiter: Jimmy Christmas III aus dem Dorf und vier weitere laufen dir nach, Sternenfüchse kämpfen mit",
+    "Reite auf Berta, der Riesenunke",
+    "Sternschnuppennacht und Rissnacht, neun Siegel der Wärter",
+    "Jeder Gegner lässt Taler fallen, neue Preise beim Händler",
+    "Rückkehrstein, Freundestrank, Kugelfischkanone, Haifisch-Säge"
    ],
    "notes_en": [
-    "New: the Snowfields with frozen lakes and ice caves",
-    "Frost weapons slow enemies down, plus a snowman cannon and ice skates",
-    "All regular enemies and the trees have been redrawn",
-    "Clods roam at night: slow, but with a hard stone fist"
+    "Companions: Jimmy Christmas III from the village and four others follow you, star foxes fight along",
+    "Ride Bertha, the giant toad",
+    "Shooting star night and rift night, nine seals of the wardens",
+    "Every enemy drops coins, new prices at the trader",
+    "Return stone, friend potion, pufferfish cannon, shark saw"
    ]
   }
  },
