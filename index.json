@@ -94,24 +94,26 @@
    ]
   },
   "project_terra": {
-   "version": "0.18.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.18.0.pck",
-   "sha256": "2119b5330f2e3eecac9c33f4f82d71e773a359148fea21ff933f5452e4d684d4",
+   "version": "0.21.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.21.0.pck",
+   "sha256": "eccb02736634183b10287413b11b2b9160ebfad36fc2a2abde17e1241e0f91db",
    "date": "2026-12-29",
-   "size": 11945360,
+   "size": 12172156,
    "notes": [
-    "Neu: das Laternenverlies, bei jedem Besuch anders (Verliestor am Amboss craften)",
-    "Dritter Boss: der Laternenwächter",
-    "Zwei neue Gegner, Fallen und neue Waffen",
-    "Der Maulwurfkönig sieht jetzt richtig mächtig aus",
-    "Zum Zusammenspielen brauchen alle 0.18.0"
+    "Neu: die Stadt Unkenquell. Eine große Halle, Stadttore, Schmiede und Mühle, alles aus Blöcken und begehbar",
+    "Sieben große Wünsche von Oma Unke lassen die Stadt wachsen, dazu jeden Tag drei Aufträge am Brett",
+    "Händler, Schmied und Wegstein: mit einem Schritt von zu Hause in die Stadt",
+    "Waffen verschmelzen beim Schmied: eine gibt die Form, die andere ihre Kraft",
+    "Neue Bau-Blöcke: Dächer mit Schrägen, Balken, Wände, Fenster, Quaderstein und Möbel",
+    "Alte Welten bekommen die Stadt beim Laden, vorher wird die Welt gesichert"
    ],
    "notes_en": [
-    "New: the Lantern Dungeon, different on every visit (craft the dungeon gate at the anvil)",
-    "Third boss: the Lantern Keeper",
-    "Two new enemies, traps and new weapons",
-    "The Mole King now looks truly mighty",
-    "To play together, everyone needs 0.18.0"
+    "New: the town of Toadwell. A great hall, city gates, smithy and mill, all built from blocks and open to walk through",
+    "Seven big wishes from Granny Croak make the town grow, plus three small jobs on the board every day",
+    "Trader, smith and waystone: one step from home to the town",
+    "Blend weapons at the smith: one gives the form, the other its power",
+    "New building blocks: sloped roofs, beams, walls, windows, cut stone and furniture",
+    "Old worlds get the town when loaded, a backup is made first"
    ]
   }
  },
