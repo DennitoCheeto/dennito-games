@@ -94,20 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.12.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.12.0.pck",
-   "sha256": "6d0aaf29a933f66021afeb7be106c953d72c0c385162050501dd3c4863d6017a",
+   "version": "0.13.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.13.0.pck",
+   "sha256": "8a501c6313cc0d882fd6ae7fc4d3d359dc30ff9dbd813d75a8ba11cf2340398f",
    "date": "2026-12-29",
-   "size": 11372740,
+   "size": 11404372,
    "notes": [
-    "Wasser: Seen, Höhlenteiche, es fließt und lässt sich stauen",
-    "Luftanzeige unter Wasser, der Taucheranzug atmet unbegrenzt",
-    "Alte Welten bekommen Seen beim Laden, nie neben Gebautem"
+    "Figur-Editor: männlich oder weiblich, Froschhut, Bärenhut, Fuchshut oder ohne Hut, viele Farben",
+    "Lieblingslook: drei Plätze für Rüstung, die man nur sieht, und Helm ausblenden",
+    "Zum Zusammenspielen brauchen alle diese Version"
    ],
    "notes_en": [
-    "Water: lakes, cave pools, it flows and can be dammed",
-    "Breath meter under water, the diver suit breathes forever",
-    "Old worlds get lakes when loaded, never next to buildings"
+    "Character creator: male or female, frog, bear or fox hat or none, lots of colours",
+    "Favourite look: three slots for armor that is only shown, and hide your helmet",
+    "To play together, everybody needs this version"
    ]
   }
  },
