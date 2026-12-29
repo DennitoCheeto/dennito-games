@@ -94,22 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.10.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.10.0.pck",
-   "sha256": "a3bd9d8e3935e7476e8cb46de8d34945685b44e0ff8f58b8b8f720d521a80e92",
+   "version": "0.11.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.11.0.pck",
+   "sha256": "4dd5f69d23bc2e4b77204a95268716ca022c8ef84318522047894d05e1f0e2a1",
    "date": "2026-12-29",
-   "size": 11200256,
+   "size": 11346440,
    "notes": [
-    "Zusammen spielen im selben Heimnetz, bis zu 4 Freunde",
-    "Neues Schmiede-Menü, Rezepte tauchen mit den Materialien auf",
-    "Maulwurfkönig, Rüstungen und Gegner sind neu gezeichnet",
-    "Erste Version im Launcher"
+    "Neue Bäume: Bunter Wald, Nadelwald und Urwald",
+    "Bäume wiegen sich im Wind und kippen beim Fällen um",
+    "Alte Welten bekommen die neuen Bäume beim Laden"
    ],
    "notes_en": [
-    "Play together in the same home network, up to 4 friends",
-    "New forge menu, recipes appear as you find their materials",
-    "The Mole King, armor and enemies have been redrawn",
-    "First version in the launcher"
+    "New trees: Colorful Woods, Pine Forest and Jungle",
+    "Trees sway in the wind and topple when chopped",
+    "Old worlds get the new trees when loaded"
    ]
   }
  },
