@@ -94,26 +94,24 @@
    ]
   },
   "project_terra": {
-   "version": "0.16.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.16.0.pck",
-   "sha256": "bc194dce74451e1f166e90b8dc909f907261ed756a3acb05def785a542711a90",
+   "version": "0.17.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.17.0.pck",
+   "sha256": "e2504974293cc4ee3128aa098e2ea41e1a1ab38033ae23660bfb142f174e0057",
    "date": "2026-12-29",
-   "size": 11799228,
+   "size": 11823944,
    "notes": [
-    "Strg: Umkreis-Hilfe beim Abbauen, Bäumefällen und Bauen",
-    "Mittlere Maustaste zeigt Mitspielern eine Stelle",
-    "Recycler, Mülleimer und Zeichen für Truhen",
-    "Bäume wachsen nach, Setzlinge zum Pflanzen",
-    "Klügere Gegner, milder Fallschaden, neue Möbel-Bilder",
-    "Mehrere können eine Truhe gleichzeitig benutzen, dazu viele Fixes aus dem Playtest"
+    "Große Grotten mit Seen unter der Erde, auch in alten Welten",
+    "Farne, leuchtende Blüten, Fische, Molche und Glühwürmchen",
+    "Maulwurfkönig neu animiert",
+    "Bosse sind viel besser zu erkennen",
+    "Neu seit 0.16: Umkreis-Hilfe mit Strg, Pings, Recycler, nachwachsende Bäume"
    ],
    "notes_en": [
-    "Ctrl: smart aim for digging, chopping and building",
-    "Middle mouse button pings a place for your friends",
-    "Recycler, trash can and signs on chests",
-    "Trees grow back, saplings to plant",
-    "Smarter enemies, mild fall damage, new furniture art",
-    "Several players can use one chest at once, plus many playtest fixes"
+    "Big grottos with lakes underground, in old worlds too",
+    "Ferns, glowing flowers, fish, newts and glow bugs",
+    "Mole King newly animated",
+    "Bosses are much easier to see",
+    "New since 0.16: smart aim with Ctrl, pings, recycler, trees grow back"
    ]
   }
  },
