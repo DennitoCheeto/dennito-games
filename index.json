@@ -94,22 +94,22 @@
    ]
   },
   "project_terra": {
-   "version": "0.23.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.23.0.pck",
-   "sha256": "d09050d4ecefa5ef7e79246aac5c91785b24006209d729b206639246be947007",
+   "version": "0.25.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.25.0.pck",
+   "sha256": "13df20cbb45ac5c77e5f25ad0369d1061222f435920fff7be759f1e47ebdcb86",
    "date": "2026-12-29",
-   "size": 12262344,
+   "size": 12653696,
    "notes": [
-    "Missionsbrett: sobald du in der Stadt warst, selbst craften und zu Hause aufstellen. Es zeigt dieselben Aufträge und gibt Hinweise, wie es weitergeht",
-    "Viel mehr Beute: rund 135 Truhen pro Welt, neue Fundstücke wie Sternenstab, Jo-Jo, Bumerang, Bratpfanne und Schatzkompass",
-    "Krüge zum Zerschlagen, Bomben, Wurfmesser, vier neue Tränke und Wundertüten",
-    "Wölfe kommen nachts seltener und allein"
+    "Neu: das Schneeland mit zugefrorenen Seen und Eishöhlen",
+    "Frostwaffen machen Gegner langsam, dazu Schneemannkanone und Schlittschuhe",
+    "Alle normalen Gegner und die Bäume sind neu gezeichnet",
+    "Nachts kommt der Brocken: langsam, aber mit harter Steinfaust"
    ],
    "notes_en": [
-    "Mission board: once you have been to the town, craft one and put it up at home. It shows the same jobs and drops hints on what could come next",
-    "Much more loot: about 135 chests per world, new finds like the star staff, yo-yo, boomerang, frying pan and treasure compass",
-    "Jugs to smash, bombs, throwing knives, four new potions and lucky bags",
-    "Wolves show up less often at night, and alone"
+    "New: the Snowfields with frozen lakes and ice caves",
+    "Frost weapons slow enemies down, plus a snowman cannon and ice skates",
+    "All regular enemies and the trees have been redrawn",
+    "Clods roam at night: slow, but with a hard stone fist"
    ]
   }
  },
