@@ -94,24 +94,24 @@
    ]
   },
   "project_terra": {
-   "version": "0.17.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.17.0.pck",
-   "sha256": "e2504974293cc4ee3128aa098e2ea41e1a1ab38033ae23660bfb142f174e0057",
+   "version": "0.18.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.18.0.pck",
+   "sha256": "2119b5330f2e3eecac9c33f4f82d71e773a359148fea21ff933f5452e4d684d4",
    "date": "2026-12-29",
-   "size": 11823944,
+   "size": 11945360,
    "notes": [
-    "Große Grotten mit Seen unter der Erde, auch in alten Welten",
-    "Farne, leuchtende Blüten, Fische, Molche und Glühwürmchen",
-    "Maulwurfkönig neu animiert",
-    "Bosse sind viel besser zu erkennen",
-    "Neu seit 0.16: Umkreis-Hilfe mit Strg, Pings, Recycler, nachwachsende Bäume"
+    "Neu: das Laternenverlies, bei jedem Besuch anders (Verliestor am Amboss craften)",
+    "Dritter Boss: der Laternenwächter",
+    "Zwei neue Gegner, Fallen und neue Waffen",
+    "Der Maulwurfkönig sieht jetzt richtig mächtig aus",
+    "Zum Zusammenspielen brauchen alle 0.18.0"
    ],
    "notes_en": [
-    "Big grottos with lakes underground, in old worlds too",
-    "Ferns, glowing flowers, fish, newts and glow bugs",
-    "Mole King newly animated",
-    "Bosses are much easier to see",
-    "New since 0.16: smart aim with Ctrl, pings, recycler, trees grow back"
+    "New: the Lantern Dungeon, different on every visit (craft the dungeon gate at the anvil)",
+    "Third boss: the Lantern Keeper",
+    "Two new enemies, traps and new weapons",
+    "The Mole King now looks truly mighty",
+    "To play together, everyone needs 0.18.0"
    ]
   }
  },
