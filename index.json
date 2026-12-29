@@ -94,20 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.11.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.11.0.pck",
-   "sha256": "4dd5f69d23bc2e4b77204a95268716ca022c8ef84318522047894d05e1f0e2a1",
+   "version": "0.12.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.12.0.pck",
+   "sha256": "6d0aaf29a933f66021afeb7be106c953d72c0c385162050501dd3c4863d6017a",
    "date": "2026-12-29",
-   "size": 11346440,
+   "size": 11372740,
    "notes": [
-    "Neue Bäume: Bunter Wald, Nadelwald und Urwald",
-    "Bäume wiegen sich im Wind und kippen beim Fällen um",
-    "Alte Welten bekommen die neuen Bäume beim Laden"
+    "Wasser: Seen, Höhlenteiche, es fließt und lässt sich stauen",
+    "Luftanzeige unter Wasser, der Taucheranzug atmet unbegrenzt",
+    "Alte Welten bekommen Seen beim Laden, nie neben Gebautem"
    ],
    "notes_en": [
-    "New trees: Colorful Woods, Pine Forest and Jungle",
-    "Trees sway in the wind and topple when chopped",
-    "Old worlds get the new trees when loaded"
+    "Water: lakes, cave pools, it flows and can be dammed",
+    "Breath meter under water, the diver suit breathes forever",
+    "Old worlds get lakes when loaded, never next to buildings"
    ]
   }
  },
