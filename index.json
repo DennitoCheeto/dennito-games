@@ -92,12 +92,31 @@
     "Six combos of two kinds of frogs",
     "Gifts after every five waves"
    ]
+  },
+  "project_terra": {
+   "version": "0.10.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.10.0.pck",
+   "sha256": "a3bd9d8e3935e7476e8cb46de8d34945685b44e0ff8f58b8b8f720d521a80e92",
+   "date": "2026-12-29",
+   "size": 11200256,
+   "notes": [
+    "Zusammen spielen im selben Heimnetz, bis zu 4 Freunde",
+    "Neues Schmiede-Menü, Rezepte tauchen mit den Materialien auf",
+    "Maulwurfkönig, Rüstungen und Gegner sind neu gezeichnet",
+    "Erste Version im Launcher"
+   ],
+   "notes_en": [
+    "Play together in the same home network, up to 4 friends",
+    "New forge menu, recipes appear as you find their materials",
+    "The Mole King, armor and enemies have been redrawn",
+    "First version in the launcher"
+   ]
   }
  },
  "launcher": {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/launcher-1.1.0.pck",
-  "sha256": "b2d4a64d4304404f5e51cc611b94c0fb89e575baa8d2abef6bf670d45f6351d3",
-  "date": "2026-12-28"
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/launcher-1.2.0.pck",
+  "sha256": "f0146d4db9074d19af72418691586e553dd6dcde344615cc2d9a6e53e1c8bbff",
+  "date": "2026-12-29"
  }
 }
