@@ -1,20 +1,20 @@
 {
  "games": {
   "froggy_pond": {
-   "version": "1.0.1",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/froggy_pond-1.0.1.pck",
-   "sha256": "95ce13851724ce40b84d36f94b692283d62ff55e3512dfb70f32ac69e8f8d82a",
-   "date": "2026-12-28",
-   "size": 31503904,
+   "version": "1.0.2",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/froggy_pond-1.0.2.pck",
+   "sha256": "c592a6bceb192b0590856adbcd9363117755822b2efe55d35a0ccf973af8ccb8",
+   "date": "2026-12-29",
+   "size": 31528504,
    "notes": [
-    "Peach und Bow haben keine weißen Pixel mehr",
-    "Frösche quaken beim Anklicken jetzt auch im Teich",
-    "Neuer Sound, wenn eine Freundschaft steigt"
+    "Neuer Kauf-Sound im Shop: Cha-Ching!",
+    "Texte auf den Shop-Reitern sitzen jetzt richtig",
+    "Die Bäume am Haus schweben nicht mehr"
    ],
    "notes_en": [
-    "Peach and Bow no longer have white pixels",
-    "Frogs now croak in the pond too when you click them",
-    "New sound when a friendship grows"
+    "New sound when you buy something: cha-ching!",
+    "The words on the shop tabs now sit properly",
+    "The trees by the cabin no longer float"
    ]
   },
   "lost_and_found": {
