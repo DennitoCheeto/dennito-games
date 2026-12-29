@@ -94,20 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.13.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.13.0.pck",
-   "sha256": "8a501c6313cc0d882fd6ae7fc4d3d359dc30ff9dbd813d75a8ba11cf2340398f",
+   "version": "0.14.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.14.0.pck",
+   "sha256": "4fb150c203c496a00bfec11433f460f0cf22b7fc717de216fd1d75e97cf9bc21",
    "date": "2026-12-29",
-   "size": 11404372,
+   "size": 11747424,
    "notes": [
-    "Figur-Editor: männlich oder weiblich, Froschhut, Bärenhut, Fuchshut oder ohne Hut, viele Farben",
-    "Lieblingslook: drei Plätze für Rüstung, die man nur sieht, und Helm ausblenden",
-    "Zum Zusammenspielen brauchen alle diese Version"
+    "Neuer Boss: die Sturmkrähe mit eigener Arena hinter einem Portal",
+    "Sturmflügel zum richtig Fliegen, Wirbelbesen, Krähenstab und Gewitterbogen",
+    "Für Koop brauchen alle diese Version"
    ],
    "notes_en": [
-    "Character creator: male or female, frog, bear or fox hat or none, lots of colours",
-    "Favourite look: three slots for armor that is only shown, and hide your helmet",
-    "To play together, everybody needs this version"
+    "New boss: the Storm Crow, with her own arena behind a portal",
+    "Storm wings for real flying, whirlwind broom, crow staff and thunder bow",
+    "Everyone needs this version for co-op"
    ]
   }
  },
