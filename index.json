@@ -116,9 +116,9 @@
   }
  },
  "launcher": {
-  "version": "1.2.0",
-  "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/launcher-1.2.0.pck",
-  "sha256": "f0146d4db9074d19af72418691586e553dd6dcde344615cc2d9a6e53e1c8bbff",
-  "date": "2026-12-29"
+  "version": "1.2.1",
+  "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/launcher-1.2.1.pck",
+  "sha256": "8b75afedb863ab125dc568b582965ad92c7c3ddda8a108a757ce750f79252b1d",
+  "date": "2026-12-30"
  }
 }
