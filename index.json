@@ -94,24 +94,22 @@
    ]
   },
   "project_terra": {
-   "version": "0.35.1",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.1.pck",
-   "sha256": "0f8960ba92dbf19f5e3e0f8a7bd691375e78a7565708b99ab08763704d945b8c",
+   "version": "0.35.2",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.2.pck",
+   "sha256": "5240423367cec545c6b0ec22a61a7cc49de277ea495e2a883b63473dc56999c6",
    "date": "2026-12-30",
-   "size": 29273216,
+   "size": 29274032,
    "notes": [
-    "Viel weniger wilde Pflanzen, auch in bestehenden Welten. Selbst Gepflanztes bleibt",
-    "Neuer Boss: das Lawinenmammut. Mammuthorn bauen und im Schneeland rufen",
-    "Neue Beute: Stoßzahn, Lawinenhorn, Mammutfell und Mini-Mammut",
-    "Talente, Ausweichsprung, Trophäen, Piraten-Invasion, Garten und Kochtopf",
-    "Alte Welten laufen weiter. Zu zweit brauchen beide diese Version"
+    "Ein Klick setzt nur noch einen Block oder eine Fackel, auch mit Umkreis-Hilfe (Strg)",
+    "Fackeln und Laternen gehen einzeln ab, die Wand dahinter bleibt",
+    "Abbauen und Bäumefällen ist 40 % leiser",
+    "Aus 0.35.1: viel weniger wilde Pflanzen, auch in bestehenden Welten"
    ],
    "notes_en": [
-    "Far fewer wild plants, also in existing worlds. What you planted yourself stays",
-    "New boss: the Avalanche Mammoth. Build the Mammoth Horn and call it in the snow land",
-    "New loot: Tusk, Avalanche Horn, Mammoth Fur and Mini Mammoth",
-    "Talents, dash, trophies, pirate invasion, garden and cooking pot",
-    "Old worlds keep working. For co-op both need this version"
+    "One click places only one block or torch, also with smart aim (Ctrl)",
+    "Torches and lanterns come off on their own, the wall behind stays",
+    "Digging and felling trees is 40 % quieter",
+    "From 0.35.1: far fewer wild plants, also in existing worlds"
    ]
   }
  },
