@@ -94,31 +94,23 @@
    ]
   },
   "project_terra": {
-   "version": "0.34.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.34.0.pck",
-   "sha256": "d1a3754e9e4d4eeb61d214ecc701481d143fe4ad905703045c57fb5c3a942121",
+   "version": "0.35.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.0.pck",
+   "sha256": "5756f90ea566007483c5423a3c164bde9837b418c6c558c446c72100eedb94cb",
    "date": "2026-12-30",
-   "size": 23792380,
+   "size": 29272208,
    "notes": [
-    "Talente: Sternenpunkte von Wärtern und aus dem Dorf",
-    "Windschal: Ausweichsprung mit Doppeltipp oder C",
-    "Trophäen von allen Bossen für die Wand",
-    "Gegner schlagen spürbar härter zu, Heilung ist langsamer",
-    "Waschbär-Piraten: Kriegshorn aufstellen und die Basis verteidigen",
-    "Kriegswerkstatt mit Stacheln, Zugbrücke und Balliste",
-    "Garten und Kochtopf: Essen, das in Bosskämpfen hilft",
-    "Neue Musik für Biome und Bosse",
+    "Neuer Boss: das Lawinenmammut. Mammuthorn bauen und im Schneeland rufen",
+    "Neue Beute: Stoßzahn, Lawinenhorn, Mammutfell und Mini-Mammut",
+    "Truhen im Urzeit-Eis unter dem Schneeland, noch bekommt sie niemand auf",
+    "Aus 0.34.0: Talente, Ausweichsprung, Trophäen, Piraten-Invasion, Garten und Kochtopf",
     "Alte Welten laufen weiter. Zu zweit brauchen beide diese Version"
    ],
    "notes_en": [
-    "Talents: star points from wardens and the village",
-    "Wind Scarf: dash with a double tap or C",
-    "Trophies of all bosses for your wall",
-    "Enemies hit noticeably harder, healing is slower",
-    "Raccoon pirates: place the war horn and defend your base",
-    "War workshop with spikes, drawbridge and ballista",
-    "Garden and cooking pot: food that helps in boss fights",
-    "New music for biomes and bosses",
+    "New boss: the Avalanche Mammoth. Build the Mammoth Horn and call it in the snow land",
+    "New loot: Tusk, Avalanche Horn, Mammoth Fur and Mini Mammoth",
+    "Chests in ancient ice below the snow land, nobody can open them yet",
+    "From 0.34.0: talents, dash, trophies, pirate invasion, garden and cooking pot",
     "Old worlds keep working. For co-op both need this version"
    ]
   }
