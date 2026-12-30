@@ -94,23 +94,23 @@
    ]
   },
   "project_terra": {
-   "version": "0.35.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.0.pck",
-   "sha256": "5756f90ea566007483c5423a3c164bde9837b418c6c558c446c72100eedb94cb",
+   "version": "0.35.1",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.1.pck",
+   "sha256": "0f8960ba92dbf19f5e3e0f8a7bd691375e78a7565708b99ab08763704d945b8c",
    "date": "2026-12-30",
-   "size": 29272208,
+   "size": 29273216,
    "notes": [
+    "Viel weniger wilde Pflanzen, auch in bestehenden Welten. Selbst Gepflanztes bleibt",
     "Neuer Boss: das Lawinenmammut. Mammuthorn bauen und im Schneeland rufen",
     "Neue Beute: Stoßzahn, Lawinenhorn, Mammutfell und Mini-Mammut",
-    "Truhen im Urzeit-Eis unter dem Schneeland, noch bekommt sie niemand auf",
-    "Aus 0.34.0: Talente, Ausweichsprung, Trophäen, Piraten-Invasion, Garten und Kochtopf",
+    "Talente, Ausweichsprung, Trophäen, Piraten-Invasion, Garten und Kochtopf",
     "Alte Welten laufen weiter. Zu zweit brauchen beide diese Version"
    ],
    "notes_en": [
+    "Far fewer wild plants, also in existing worlds. What you planted yourself stays",
     "New boss: the Avalanche Mammoth. Build the Mammoth Horn and call it in the snow land",
     "New loot: Tusk, Avalanche Horn, Mammoth Fur and Mini Mammoth",
-    "Chests in ancient ice below the snow land, nobody can open them yet",
-    "From 0.34.0: talents, dash, trophies, pirate invasion, garden and cooking pot",
+    "Talents, dash, trophies, pirate invasion, garden and cooking pot",
     "Old worlds keep working. For co-op both need this version"
    ]
   }
