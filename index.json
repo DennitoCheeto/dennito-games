@@ -94,28 +94,28 @@
    ]
   },
   "project_terra": {
-   "version": "0.38.1",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.38.1.pck",
-   "sha256": "a4fb9431dbb1a48ca1d15d013a7db9c081936062bf93bfec15782caed4881855",
+   "version": "0.41.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.41.0.pck",
+   "sha256": "f9e5294d15c28f8308f813dc0c8735db3f95bf1f324ee64a3b9e4a5eceab4d03",
    "date": "2026-12-30",
-   "size": 31227624,
+   "size": 34350132,
    "notes": [
-    "Aufträge am Brett annehmen: sie bleiben, bis du sie erledigt hast. Alles steht im neuen Questbuch (J)",
-    "Kochbuch überall öffnen (K), mit den Zutaten zu jedem Gericht. Ruhigere Menüs und Knöpfe",
-    "Der Recycler ist jetzt eine eigene Kiste und mahlt deine alten Sachen klein",
-    "Neu zum Einrichten: Sofa, Regale, Blumen, Lagerfeuer, Brunnen und rote Ziegel",
-    "Blöcke direkt austauschen, Zäune hinter alles setzen, und wo Licht ist, erscheinen keine Gegner",
-    "Vögel, knisterndes Feuer und eigene Regler für Umgebung und Effekte",
-    "Viele Fehler behoben. Achtung: Fallschaden ist jetzt deutlich höher"
+    "Zwölf ganz neue Talente. Wer schon welche hatte, kann seine Punkte neu verteilen",
+    "Vier Rüstungssets für Schwert, Bogen, Stäbe und Helfer, dazu neue Helfer zum Rufen",
+    "In Unkenquell gibt es ein Teehaus, eine Schneiderei und später noch jemanden, der schraubt",
+    "Tee statt Tränke: Blumen sammeln, Rezepte lernen und zu Hause aufbrühen",
+    "Sieben neue Gegner, eine neue besondere Nacht, riesige Höhlen und verlassene Orte mit Schätzen",
+    "Die Basis lässt sich in drei Stufen vergrößern",
+    "Über 40 Wünsche und Fehler aus der letzten Runde erledigt. Alle müssen auf 0.41 sein, um zusammen zu spielen"
    ],
    "notes_en": [
-    "Accept jobs at the board: they stay until you finish them. Everything is in the new quest journal (J)",
-    "Open the cook book anywhere (K), with the ingredients of every dish. Calmer menus and buttons",
-    "The recycler is now a box of its own and grinds up your old things",
-    "New for your home: sofa, shelves, flowers, camp fire, fountain and red bricks",
-    "Swap blocks directly, put fences behind anything, and no enemies appear where there is light",
-    "Birds, crackling fire and separate sliders for surroundings and effects",
-    "Many bugs fixed. Careful: falling hurts a lot more now"
+    "Twelve brand-new talents. If you already had some, you can spend your points again",
+    "Four armor sets for swords, bows, staffs and helpers, plus new helpers to call",
+    "Unkenquell now has a teahouse, a tailor and, later on, someone who tinkers",
+    "Tea instead of potions: gather flowers, learn recipes and brew at home",
+    "Seven new enemies, a new special night, huge caves and forgotten places with treasure",
+    "Your base can grow in three steps",
+    "More than 40 wishes and bugs from the last round done. Everyone needs 0.41 to play together"
    ]
   }
  },
