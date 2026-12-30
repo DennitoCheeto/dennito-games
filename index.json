@@ -94,20 +94,22 @@
    ]
   },
   "project_terra": {
-   "version": "0.35.3",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.3.pck",
-   "sha256": "7a077c4afea3657a9aa78efca28e9c0e41ef9be579c8baa5971312c67840f30d",
+   "version": "0.36.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.36.0.pck",
+   "sha256": "bdc27dcde44b67a7cb057b4293505592b7c592c6e78e2acefb3dbcbe534b436c",
    "date": "2026-12-30",
-   "size": 29274208,
+   "size": 29522216,
    "notes": [
-    "„Alle“ beim Craften stellt nur noch her, was du ausgewählt hast",
-    "Brocken rennt nach einem Treffer nicht mehr davon",
-    "Aus 0.35.2: Ein Klick setzt genau einen Block, Fackeln gehen einzeln ab, Abbauen ist leiser"
+    "Neuer Boss: der Gletscherwal. Walflöte bauen und tief unter dem Schneeland in einer Atemhalle spielen",
+    "Lass dich verschlucken und triff sein Herz",
+    "Neue Beute: Harpune, Walgesang, Blasloch und Babywal. Danach taut das Urzeit-Eis um die Truhen",
+    "Alte Welten laufen weiter. Zu zweit brauchen beide diese Version"
    ],
    "notes_en": [
-    "“All” in crafting only makes what you have chosen",
-    "Clods no longer runs off after a hit",
-    "From 0.35.2: one click places exactly one block, torches come off on their own, digging is quieter"
+    "New boss: the Glacier Whale. Build the Whale Flute and play it in a breathing hall deep below the snow land",
+    "Get swallowed and hit his heart",
+    "New loot: Harpoon, Whale Song, Blowhole and Baby Whale. After that the ancient ice around the chests melts",
+    "Old worlds keep working. For co-op both need this version"
    ]
   }
  },
