@@ -94,24 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.29.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.29.0.pck",
-   "sha256": "eb470ed440a4f249f29c2bf70464a24c8bce59913b47ab90b101898578c2a9d7",
-   "date": "2026-12-29",
-   "size": 12738684,
+   "version": "0.30.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.30.0.pck",
+   "sha256": "1aeb3178017234a112c6f2574ad0caa75ba2fa8a5757c6d70aad96c94ba1d010",
+   "date": "2026-12-30",
+   "size": 12954696,
    "notes": [
-    "Begleiter: Jimmy Christmas III aus dem Dorf und vier weitere laufen dir nach, Sternenfüchse kämpfen mit",
-    "Reite auf Berta, der Riesenunke",
-    "Sternschnuppennacht und Rissnacht, neun Siegel der Wärter",
-    "Jeder Gegner lässt Taler fallen, neue Preise beim Händler",
-    "Rückkehrstein, Freundestrank, Kugelfischkanone, Haifisch-Säge"
+    "56 neue Sounds: Waffen, Gegner, Bosse, Graben und mehr",
+    "Schritte klingen auf Gras, Stein, Holz und Schnee verschieden",
+    "Aus 0.29.0: Jimmy Christmas III und andere Begleiter, Berta zum Reiten, besondere Nächte"
    ],
    "notes_en": [
-    "Companions: Jimmy Christmas III from the village and four others follow you, star foxes fight along",
-    "Ride Bertha, the giant toad",
-    "Shooting star night and rift night, nine seals of the wardens",
-    "Every enemy drops coins, new prices at the trader",
-    "Return stone, friend potion, pufferfish cannon, shark saw"
+    "56 new sounds: weapons, enemies, bosses, digging and more",
+    "Steps sound different on grass, stone, wood and snow",
+    "From 0.29.0: Jimmy Christmas III and other companions, Bertha to ride, special nights"
    ]
   }
  },
