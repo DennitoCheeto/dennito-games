@@ -94,12 +94,13 @@
    ]
   },
   "project_terra": {
-   "version": "0.41.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.41.0.pck",
-   "sha256": "f9e5294d15c28f8308f813dc0c8735db3f95bf1f324ee64a3b9e4a5eceab4d03",
+   "version": "0.41.1",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.41.1.pck",
+   "sha256": "05c70de5a19431c85c054fb2dbdfe2e93be66ef47c03a5c9a13b97022db2ac67",
    "date": "2026-12-30",
-   "size": 34350132,
+   "size": 34350244,
    "notes": [
+    "Neu in 0.41.1: Knöpfe und Schrift in den Menüs sitzen wieder richtig",
     "Zwölf ganz neue Talente. Wer schon welche hatte, kann seine Punkte neu verteilen",
     "Vier Rüstungssets für Schwert, Bogen, Stäbe und Helfer, dazu neue Helfer zum Rufen",
     "In Unkenquell gibt es ein Teehaus, eine Schneiderei und später noch jemanden, der schraubt",
@@ -109,6 +110,7 @@
     "Über 40 Wünsche und Fehler aus der letzten Runde erledigt. Alle müssen auf 0.41 sein, um zusammen zu spielen"
    ],
    "notes_en": [
+    "New in 0.41.1: buttons and words in the menus sit where they should",
     "Twelve brand-new talents. If you already had some, you can spend your points again",
     "Four armor sets for swords, bows, staffs and helpers, plus new helpers to call",
     "Unkenquell now has a teahouse, a tailor and, later on, someone who tinkers",
