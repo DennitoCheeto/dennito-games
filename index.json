@@ -94,24 +94,28 @@
    ]
   },
   "project_terra": {
-   "version": "0.37.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.37.0.pck",
-   "sha256": "16b6ce1750643f50de710e10a4e024ccb52e574f68b0436d93a9a0ca2b5614d0",
+   "version": "0.38.1",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.38.1.pck",
+   "sha256": "a4fb9431dbb1a48ca1d15d013a7db9c081936062bf93bfec15782caed4881855",
    "date": "2026-12-30",
-   "size": 30645956,
+   "size": 31227624,
    "notes": [
-    "Euer Feedback ist drin: Fehler an Türen, Fenstern, Wänden und beim Bauen behoben",
-    "Neu zum Bauen: Treppen, Leitern, Schornstein, Glasblock",
-    "Größere Rucksäcke, Sortieren und Favoriten (Alt+Klick)",
-    "Es regnet manchmal, und im Schneeland schneit es dicht",
-    "Warenkorb beim Händler und ein Samenmacher"
+    "Aufträge am Brett annehmen: sie bleiben, bis du sie erledigt hast. Alles steht im neuen Questbuch (J)",
+    "Kochbuch überall öffnen (K), mit den Zutaten zu jedem Gericht. Ruhigere Menüs und Knöpfe",
+    "Der Recycler ist jetzt eine eigene Kiste und mahlt deine alten Sachen klein",
+    "Neu zum Einrichten: Sofa, Regale, Blumen, Lagerfeuer, Brunnen und rote Ziegel",
+    "Blöcke direkt austauschen, Zäune hinter alles setzen, und wo Licht ist, erscheinen keine Gegner",
+    "Vögel, knisterndes Feuer und eigene Regler für Umgebung und Effekte",
+    "Viele Fehler behoben. Achtung: Fallschaden ist jetzt deutlich höher"
    ],
    "notes_en": [
-    "Your feedback is in: fixed doors, windows, walls and building",
-    "New for building: stairs, ladders, chimney, glass block",
-    "Bigger backpacks, sorting and favourites (Alt+click)",
-    "It rains now and then, with thick snow in the snow land",
-    "A shopping cart at the trader and a seed maker"
+    "Accept jobs at the board: they stay until you finish them. Everything is in the new quest journal (J)",
+    "Open the cook book anywhere (K), with the ingredients of every dish. Calmer menus and buttons",
+    "The recycler is now a box of its own and grinds up your old things",
+    "New for your home: sofa, shelves, flowers, camp fire, fountain and red bricks",
+    "Swap blocks directly, put fences behind anything, and no enemies appear where there is light",
+    "Birds, crackling fire and separate sliders for surroundings and effects",
+    "Many bugs fixed. Careful: falling hurts a lot more now"
    ]
   }
  },
