@@ -94,22 +94,24 @@
    ]
   },
   "project_terra": {
-   "version": "0.36.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.36.0.pck",
-   "sha256": "bdc27dcde44b67a7cb057b4293505592b7c592c6e78e2acefb3dbcbe534b436c",
+   "version": "0.37.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.37.0.pck",
+   "sha256": "16b6ce1750643f50de710e10a4e024ccb52e574f68b0436d93a9a0ca2b5614d0",
    "date": "2026-12-30",
-   "size": 29522216,
+   "size": 30645956,
    "notes": [
-    "Neuer Boss: der Gletscherwal. Walflöte bauen und tief unter dem Schneeland in einer Atemhalle spielen",
-    "Lass dich verschlucken und triff sein Herz",
-    "Neue Beute: Harpune, Walgesang, Blasloch und Babywal. Danach taut das Urzeit-Eis um die Truhen",
-    "Alte Welten laufen weiter. Zu zweit brauchen beide diese Version"
+    "Euer Feedback ist drin: Fehler an Türen, Fenstern, Wänden und beim Bauen behoben",
+    "Neu zum Bauen: Treppen, Leitern, Schornstein, Glasblock",
+    "Größere Rucksäcke, Sortieren und Favoriten (Alt+Klick)",
+    "Es regnet manchmal, und im Schneeland schneit es dicht",
+    "Warenkorb beim Händler und ein Samenmacher"
    ],
    "notes_en": [
-    "New boss: the Glacier Whale. Build the Whale Flute and play it in a breathing hall deep below the snow land",
-    "Get swallowed and hit his heart",
-    "New loot: Harpoon, Whale Song, Blowhole and Baby Whale. After that the ancient ice around the chests melts",
-    "Old worlds keep working. For co-op both need this version"
+    "Your feedback is in: fixed doors, windows, walls and building",
+    "New for building: stairs, ladders, chimney, glass block",
+    "Bigger backpacks, sorting and favourites (Alt+click)",
+    "It rains now and then, with thick snow in the snow land",
+    "A shopping cart at the trader and a seed maker"
    ]
   }
  },
