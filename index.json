@@ -94,22 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.35.2",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.2.pck",
-   "sha256": "5240423367cec545c6b0ec22a61a7cc49de277ea495e2a883b63473dc56999c6",
+   "version": "0.35.3",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.35.3.pck",
+   "sha256": "7a077c4afea3657a9aa78efca28e9c0e41ef9be579c8baa5971312c67840f30d",
    "date": "2026-12-30",
-   "size": 29274032,
+   "size": 29274208,
    "notes": [
-    "Ein Klick setzt nur noch einen Block oder eine Fackel, auch mit Umkreis-Hilfe (Strg)",
-    "Fackeln und Laternen gehen einzeln ab, die Wand dahinter bleibt",
-    "Abbauen und Bäumefällen ist 40 % leiser",
-    "Aus 0.35.1: viel weniger wilde Pflanzen, auch in bestehenden Welten"
+    "„Alle“ beim Craften stellt nur noch her, was du ausgewählt hast",
+    "Brocken rennt nach einem Treffer nicht mehr davon",
+    "Aus 0.35.2: Ein Klick setzt genau einen Block, Fackeln gehen einzeln ab, Abbauen ist leiser"
    ],
    "notes_en": [
-    "One click places only one block or torch, also with smart aim (Ctrl)",
-    "Torches and lanterns come off on their own, the wall behind stays",
-    "Digging and felling trees is 40 % quieter",
-    "From 0.35.1: far fewer wild plants, also in existing worlds"
+    "“All” in crafting only makes what you have chosen",
+    "Clods no longer runs off after a hit",
+    "From 0.35.2: one click places exactly one block, torches come off on their own, digging is quieter"
    ]
   }
  },
