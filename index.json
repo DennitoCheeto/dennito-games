@@ -94,20 +94,24 @@
    ]
   },
   "project_terra": {
-   "version": "0.42.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.42.0.pck",
-   "sha256": "5074da4e116c4db456830cc0e3a282bd4d7ace628e7eacd86531023f0995bc46",
+   "version": "0.45.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.45.0.pck",
+   "sha256": "1a181986d4a111dc4f58e1e0797587abe1c8b9ff34d0213af847e1cc1b8bd590",
    "date": "2026-12-31",
-   "size": 34371388,
+   "size": 34284272,
    "notes": [
-    "Die Leute in Unkenquell sind neu gezeichnet und laufen jetzt flüssig",
-    "Schattenwolf, Dornenkriecher und Wanderrüstung sehen ganz neu aus. Die Wanderrüstung trägt einen von drei Helmen",
-    "Zusammen spielen geht weiter mit allen, die 0.41 oder neuer haben"
+    "Die Waschbär-Piraten kommen in doppelter Stärke, öffnen Türen, und ihr Käpt'n geht durch jede Wand",
+    "Berta gibt es jetzt als Belohnung von Oma Unke. R steigt auf. Laternen und Reittiere haben eigene Plätze",
+    "Neu unter der Erde: Matsch, Lehm, Sandnester, riesige Höhlen und eine alte Halle mit einem kalten Tor",
+    "Alles läuft etwas ruhiger. Gegner sind zäher, Rissnächte härter, Talente sind jetzt Accessoires",
+    "Zum Zusammenspielen brauchen alle 0.45"
    ],
    "notes_en": [
-    "The folk of Unkenquell have been redrawn and now walk smoothly",
-    "Shadow wolf, thorn roller and walking armor have a brand-new look. The walking armor wears one of three helmets",
-    "You can still play together with everyone on 0.41 or newer"
+    "The raccoon pirates come in double strength, open doors, and their captain walks through every wall",
+    "Berta is now a reward from Granny Croak. Press R to ride. Lanterns and mounts have their own slots",
+    "New underground: mud, clay, pockets of sand, giant caves and an old hall with a cold gate",
+    "Everything moves a little calmer. Enemies are tougher, rift nights harder, talents are now accessories",
+    "To play together, everyone needs 0.45"
    ]
   }
  },
