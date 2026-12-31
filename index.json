@@ -94,30 +94,20 @@
    ]
   },
   "project_terra": {
-   "version": "0.41.1",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.41.1.pck",
-   "sha256": "05c70de5a19431c85c054fb2dbdfe2e93be66ef47c03a5c9a13b97022db2ac67",
-   "date": "2026-12-30",
-   "size": 34350244,
+   "version": "0.42.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.42.0.pck",
+   "sha256": "5074da4e116c4db456830cc0e3a282bd4d7ace628e7eacd86531023f0995bc46",
+   "date": "2026-12-31",
+   "size": 34371388,
    "notes": [
-    "Neu in 0.41.1: Knöpfe und Schrift in den Menüs sitzen wieder richtig",
-    "Zwölf ganz neue Talente. Wer schon welche hatte, kann seine Punkte neu verteilen",
-    "Vier Rüstungssets für Schwert, Bogen, Stäbe und Helfer, dazu neue Helfer zum Rufen",
-    "In Unkenquell gibt es ein Teehaus, eine Schneiderei und später noch jemanden, der schraubt",
-    "Tee statt Tränke: Blumen sammeln, Rezepte lernen und zu Hause aufbrühen",
-    "Sieben neue Gegner, eine neue besondere Nacht, riesige Höhlen und verlassene Orte mit Schätzen",
-    "Die Basis lässt sich in drei Stufen vergrößern",
-    "Über 40 Wünsche und Fehler aus der letzten Runde erledigt. Alle müssen auf 0.41 sein, um zusammen zu spielen"
+    "Die Leute in Unkenquell sind neu gezeichnet und laufen jetzt flüssig",
+    "Schattenwolf, Dornenkriecher und Wanderrüstung sehen ganz neu aus. Die Wanderrüstung trägt einen von drei Helmen",
+    "Zusammen spielen geht weiter mit allen, die 0.41 oder neuer haben"
    ],
    "notes_en": [
-    "New in 0.41.1: buttons and words in the menus sit where they should",
-    "Twelve brand-new talents. If you already had some, you can spend your points again",
-    "Four armor sets for swords, bows, staffs and helpers, plus new helpers to call",
-    "Unkenquell now has a teahouse, a tailor and, later on, someone who tinkers",
-    "Tea instead of potions: gather flowers, learn recipes and brew at home",
-    "Seven new enemies, a new special night, huge caves and forgotten places with treasure",
-    "Your base can grow in three steps",
-    "More than 40 wishes and bugs from the last round done. Everyone needs 0.41 to play together"
+    "The folk of Unkenquell have been redrawn and now walk smoothly",
+    "Shadow wolf, thorn roller and walking armor have a brand-new look. The walking armor wears one of three helmets",
+    "You can still play together with everyone on 0.41 or newer"
    ]
   }
  },
