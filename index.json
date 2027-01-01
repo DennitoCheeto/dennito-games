@@ -94,24 +94,24 @@
    ]
   },
   "project_terra": {
-   "version": "0.45.0",
-   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.45.0.pck",
-   "sha256": "1a181986d4a111dc4f58e1e0797587abe1c8b9ff34d0213af847e1cc1b8bd590",
-   "date": "2026-12-31",
-   "size": 34284272,
+   "version": "0.47.0",
+   "url": "https://raw.githubusercontent.com/DennitoCheeto/dennito-games/main/spiele/project_terra-0.47.0.pck",
+   "sha256": "ff57f8cfe745e313dbbb8f2d127cafe0693ad431d2bf1098247dc0014da0dd20",
+   "date": "2027-01-01",
+   "size": 34591308,
    "notes": [
-    "Die Waschbär-Piraten kommen in doppelter Stärke, öffnen Türen, und ihr Käpt'n geht durch jede Wand",
-    "Berta gibt es jetzt als Belohnung von Oma Unke. R steigt auf. Laternen und Reittiere haben eigene Plätze",
-    "Neu unter der Erde: Matsch, Lehm, Sandnester, riesige Höhlen und eine alte Halle mit einem kalten Tor",
-    "Alles läuft etwas ruhiger. Gegner sind zäher, Rissnächte härter, Talente sind jetzt Accessoires",
-    "Zum Zusammenspielen brauchen alle 0.45"
+    "Drei neue Erze, vier Spitzhacken und neue Rüstungen: Nach jedem Boss gibt es etwas Neues zu holen",
+    "Die späteren Bosse sind stärker und haben neue Tricks",
+    "Helfer greifen von selbst an, und acht Gegner sind jetzt so groß wie ihr",
+    "Weitere Sicht und kleinere Menüs, beides in den Optionen einstellbar",
+    "Am besten eine neue Welt anfangen. Zum Zusammenspielen brauchen alle 0.47"
    ],
    "notes_en": [
-    "The raccoon pirates come in double strength, open doors, and their captain walks through every wall",
-    "Berta is now a reward from Granny Croak. Press R to ride. Lanterns and mounts have their own slots",
-    "New underground: mud, clay, pockets of sand, giant caves and an old hall with a cold gate",
-    "Everything moves a little calmer. Enemies are tougher, rift nights harder, talents are now accessories",
-    "To play together, everyone needs 0.45"
+    "Three new ores, four pickaxes and new armor: there is something new to get after every boss",
+    "The later bosses are stronger and have new tricks",
+    "Helpers attack on their own, and eight enemies are now your size",
+    "A wider view and smaller menus, both adjustable in the options",
+    "Best to start a new world. To play together, everyone needs 0.47"
    ]
   }
  },
